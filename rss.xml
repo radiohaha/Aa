@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>알뜰 비교 노트</title>
+    <link>https://radiohaha.github.io/Aa/</link>
+    <atom:link href="https://radiohaha.github.io/Aa/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>생활비와 카드, 쇼핑 적립을 직접 확인한 숫자로만 정리합니다. 과장 없이요.</description>
+    <language>ko</language>
+    <lastBuildDate>Sat, 02 Jan 2027 00:50:00 +0900</lastBuildDate>
+    <item>
+      <title>뱅크샐러드 송금 수수료, 11번째부터 500원인데 내 계좌 이체도 깎이더라고요 (2027년 1월)</title>
+      <link>https://radiohaha.github.io/Aa/posts/2027-01-02-banksalad-transfer-fee-alternatives.html</link>
+      <guid isPermaLink="true">https://radiohaha.github.io/Aa/posts/2027-01-02-banksalad-transfer-fee-alternatives.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:45:00 +0900</pubDate>
+      <category>송금·수수료</category>
+      <description>월 10회 무료 안에 본인 계좌 이체와 리워드 출금까지 차감됩니다. 무료 대안 4곳과 오픈뱅킹 통합 1일 1,000만 원 한도까지 2026년 12월 31일 기준으로 정리했어요.</description>
+      <enclosure url="https://radiohaha.github.io/Aa/images/banksalad-alternatives-hero.jpg" type="image/jpeg" length="104839"/>
+    </item>
+    <item>
+      <title>쿠팡 경유 적립, 제일 높은 숫자가 제일 좋은 게 아니더라고요 (2027년 1월)</title>
+      <link>https://radiohaha.github.io/Aa/posts/2027-01-02-coupang-cashback.html</link>
+      <guid isPermaLink="true">https://radiohaha.github.io/Aa/posts/2027-01-02-coupang-cashback.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:20:00 +0900</pubDate>
+      <category>쇼핑·적립</category>
+      <description>3.6%는 룰렛이고, 자급제 하나 섞이면 주문 전체가 날아갑니다. 2027년 1월 1일 기준으로 적립처 다섯 곳과 카드 두 장을 솔직하게 뜯어봤어요.</description>
+      <enclosure url="https://radiohaha.github.io/Aa/images/coupang-cashback-hero.jpg" type="image/jpeg" length="142089"/>
+    </item>
+  </channel>
+</rss>
