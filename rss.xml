@@ -6,7 +6,16 @@
     <atom:link href="https://radiohaha.github.io/Aa/rss.xml" rel="self" type="application/rss+xml"/>
     <description>생활비와 카드, 쇼핑 적립을 직접 확인한 숫자로만 정리합니다. 과장 없이요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:50:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:30:00 +0900</lastBuildDate>
+    <item>
+      <title>대중교통 40% 소득공제, 올해부터 사라졌습니다 (신용 15% vs 체크 30%)</title>
+      <link>https://radiohaha.github.io/Aa/posts/2027-01-02-transit-tax-deduction-2027.html</link>
+      <guid isPermaLink="true">https://radiohaha.github.io/Aa/posts/2027-01-02-transit-tax-deduction-2027.html</guid>
+      <pubDate>Sat, 02 Jan 2027 13:30:00 +0900</pubDate>
+      <category>카드·세금</category>
+      <description>2027년 1월 1일 사용분부터 대중교통 40% 우대 공제가 폐지돼 신용카드 15%, 체크카드 30%로 갈립니다. 이번 연말정산 적용 시점과 모두의 카드(K-패스) 비교까지 정리했어요.</description>
+      <enclosure url="https://radiohaha.github.io/Aa/images/transit-deduction-hero.jpg" type="image/jpeg" length="95702"/>
+    </item>
     <item>
       <title>뱅크샐러드 송금 수수료, 11번째부터 500원인데 내 계좌 이체도 깎이더라고요 (2027년 1월)</title>
       <link>https://radiohaha.github.io/Aa/posts/2027-01-02-banksalad-transfer-fee-alternatives.html</link>

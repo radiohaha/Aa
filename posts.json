@@ -7,6 +7,24 @@
   },
   "posts": [
     {
+      "slug": "2027-01-02-transit-tax-deduction-2027",
+      "title": "대중교통 40% 소득공제, 올해부터 사라졌습니다 (신용 15% vs 체크 30%)",
+      "date": "2027-01-02",
+      "published_at": "2027-01-02T13:30:00+09:00",
+      "as_of": "2027-01-02",
+      "category": "카드·세금",
+      "summary": "2027년 1월 1일 사용분부터 대중교통 40% 우대 공제가 폐지돼 신용카드 15%, 체크카드 30%로 갈립니다. 이번 연말정산 적용 시점과 모두의 카드(K-패스) 비교까지 정리했어요.",
+      "image": "images/transit-deduction-hero.jpg",
+      "path": "posts/2027-01-02-transit-tax-deduction-2027.html",
+      "url": "https://radiohaha.github.io/Aa/posts/2027-01-02-transit-tax-deduction-2027.html",
+      "keywords": [
+        "대중교통 소득공제 2027",
+        "대중교통 40% 폐지",
+        "교통비 체크카드 신용카드",
+        "모두의 카드 K-패스 비교"
+      ]
+    },
+    {
       "slug": "2027-01-02-banksalad-transfer-fee-alternatives",
       "title": "뱅크샐러드 송금 수수료, 11번째부터 500원인데 내 계좌 이체도 깎이더라고요 (2027년 1월)",
       "date": "2027-01-02",
